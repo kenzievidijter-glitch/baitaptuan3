@@ -13,4 +13,3 @@ if b%a==0:
         print("NO")
 else:
     print("NO")
-    
